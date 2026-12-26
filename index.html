@@ -222,6 +222,7 @@
 .project-link {
     display: inline-block;
     transition: 0.3s;
+    cursor: pointer;
 }
 
 .project-card:hover .project-link {
@@ -244,6 +245,12 @@
 }
 .project-link {
     color: #9E1825;
+}
+.project-open,
+.project-open *,
+.project-link {
+    cursor: pointer !important;
+    user-select: none;
 }
   </style>
 </head>
