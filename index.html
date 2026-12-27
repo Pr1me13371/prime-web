@@ -222,7 +222,12 @@
 .project-link {
     display: inline-block;
     transition: 0.3s;
-    cursor: pointer;
+    cursor: pointer !important;
+    pointer-events: none;
+}
+
+.project-open {
+    cursor: pointer !important;
 }
 
 .project-card:hover .project-link {
