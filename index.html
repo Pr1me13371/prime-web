@@ -589,6 +589,35 @@ nav a:hover {
     }
 
 }
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 13px;
+    }
+}
+.project-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.project-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
   </style>
 </head>
 <body>
@@ -856,5 +885,21 @@ nav a:hover {
     </div>
 
 </footer>
+<script>
+const cards = document.querySelectorAll('.project-card');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
 </body>
 </html>
