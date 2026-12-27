@@ -529,6 +529,66 @@ nav a:hover {
     background: #C13A45;
     transform: translateY(-3px);
 }
+.footer {
+    padding: 45px 8% 25px;
+    background: #090909;
+    border-top: 1px solid #252525;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.footer-logo span {
+    color: #9E1825;
+}
+
+.footer p {
+    color: #999;
+    margin-bottom: 20px;
+}
+
+.footer a {
+    color: #C13A45;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #252525;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #666;
+    font-size: 13px;
+}
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+}
   </style>
 </head>
 <body>
@@ -726,7 +786,7 @@ nav a:hover {
         <div class="price-card featured">
             <span class="price-number">02 / BUSINESS</span>
             <h3>Сайт для бизнеса</h3>
-            <div class="price">от 10 000 ₽</div>
+            <div class="price">10 000 ₽</div>
             <p>Более подробный сайт для презентации услуг компании.</p>
             <ul>
                 <li>Несколько разделов</li>
@@ -779,5 +839,22 @@ nav a:hover {
     </a>
 
 </section>
+<footer class="footer">
+
+    <div class="footer-logo">
+        PRIME<span>WEB.</span>
+    </div>
+
+    <p>Создаём сайты, которые развивают бизнес.</p>
+
+    <a href="https://t.me/Workedsites" target="_blank">
+        Telegram →
+    </a>
+
+    <div class="footer-bottom">
+        © 2026 PRIME WEB. Все права защищены.
+    </div>
+
+</footer>
 </body>
 </html>
