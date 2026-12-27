@@ -618,6 +618,16 @@ nav a:hover {
     opacity: 1;
     transform: translateY(0);
 }
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
   </style>
 </head>
 <body>
@@ -900,6 +910,27 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 cards.forEach(card => observer.observe(card));
+</script>
+<script>
+const revealItems = document.querySelectorAll(
+    'section:not(.hero) > *'
+);
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealItems.forEach(item => {
+    item.classList.add('scroll-reveal');
+    revealObserver.observe(item);
+});
 </script>
 </body>
 </html>
