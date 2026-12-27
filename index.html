@@ -81,7 +81,44 @@
       font-weight: bold;
       transition: 0.3s;
     }
+      .hero {
+    align-items: flex-start;
+}
 
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.button {
+    border: 1px solid #9E1825;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #C13A45;
+    transform: translateY(-3px);
+}
+
+.button-secondary,
+.button-secondary:visited {
+    display: inline-block;
+    padding: 18px 30px;
+    color: #ffffff;
+    border: 1px solid #9E1825;
+    text-decoration: none;
+    font-weight: bold;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.button-secondary:hover {
+    color: #ffffff;
+    background: #9E1825;
+    transform: translateY(-3px);
+}
     .button:hover {
       background: #C13A45;
       color: black;
@@ -284,9 +321,15 @@
       и вниманием к деталям.
     </p>
 
+<div class="hero-actions">
     <a href="#projects" class="button">
-      НАШИ ПРОЕКТЫ →
+        НАШИ ПРОЕКТЫ →
     </a>
+
+<a href="https://t.me/Workedsites" class="button-secondary" target="_blank">
+    ОБСУДИТЬ ПРОЕКТ →
+</a>
+</div>
   </section>
 
 <section class="projects" id="projects">
